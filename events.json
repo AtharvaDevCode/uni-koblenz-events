@@ -1,74 +1,7 @@
 {
-  "last_updated": "2026-11-27T16:55:28",
-  "count": 93,
+  "last_updated": "2026-11-28T15:45:42",
+  "count": 90,
   "events": [
-    {
-      "original_lang": "de",
-      "title_original": "Studentische Stunde",
-      "title_en": "Student Hour",
-      "description_original": "Wenn dich unser Programm interessiert und du noch mehr erfahren willst, dann komm diesen Mittwoch zur studentischen Stunde auf den Mikadoplatz und sprich uns an!",
-      "description_en": "If you are interested in our program and want to learn more, come this Wednesday to the student hour at Mikadoplatz and talk to us!",
-      "event_language": "DE",
-      "category": "Social & Parties",
-      "start_datetime": "2026-11-27T00:00:00",
-      "end_datetime": null,
-      "location": "Mikadoplatz",
-      "registration_required": false,
-      "registration_url": null,
-      "is_free": true,
-      "sources": [
-        "AStA Newsletter"
-      ],
-      "source_urls": [
-        "https://asta-newsletter.uni-koblenz.de/archiv/asta-newsletter-2026-14-11"
-      ],
-      "id": "cccbf4fca38d"
-    },
-    {
-      "original_lang": "de",
-      "title_original": "Grenzen setzen. Selbstbewusst handeln. Gemeinsam stark. - Interaktiver Workshop für Studentinnen",
-      "title_en": "Setting Boundaries. Acting Confidently. Strong Together. - Interactive Workshop for Female Students",
-      "description_original": "Interaktiver Workshop des Gleichstellungsbüros, um Strategien der Selbstbehauptung und klare Positionierung im Umgang mit Grenzüberschreitungen zu lernen. Die Teilnahme ist kostenlos und auf 15 Studentinnen beschränkt.",
-      "description_en": "Interactive workshop by the Office for Gender Equality to learn self-assertion strategies and clear positioning when dealing with boundary violations. Participation is free and limited to 15 female students.",
-      "event_language": "DE",
-      "category": "Academic & Workshops",
-      "start_datetime": "2026-11-27T00:00:00",
-      "end_datetime": null,
-      "location": null,
-      "registration_required": true,
-      "registration_url": "https://www.uni-koblenz.de/de/gleichstellung/grenzen-setzen-studentinnen",
-      "is_free": true,
-      "sources": [
-        "AStA Newsletter"
-      ],
-      "source_urls": [
-        "https://asta-newsletter.uni-koblenz.de/archiv/asta-newsletter-2026-14-11"
-      ],
-      "id": "502075ba6fc6"
-    },
-    {
-      "original_lang": "de",
-      "title_original": "China Crashkurs – Einblicke in die Kultur und Sprache Chinas",
-      "title_en": "China Crash Course – Insights into Chinese Culture and Language",
-      "description_original": "Workshop zur Kultur und Sprache Chinas, inklusive Medienbild, Klischees, Schriftzeichen und Aussprache. Anmeldung erforderlich.",
-      "description_en": "Workshop on Chinese culture and language, including media perception, stereotypes, characters, and pronunciation. Registration required.",
-      "event_language": "DE",
-      "category": "Academic & Workshops",
-      "start_datetime": "2026-11-27T12:00:00",
-      "end_datetime": "2026-11-27T17:00:00",
-      "location": "C206",
-      "registration_required": true,
-      "registration_url": "https://www.uni-koblenz.de/de/international/veranstaltungen-und-projekte/international-week",
-      "is_free": true,
-      "sources": [
-        "International Week Program"
-      ],
-      "source_urls": [
-        "https://www.uni-koblenz.de/de/international/veranstaltungen-und-projekte/international-week",
-        "https://olat.vcrp.de/url/RepositoryEntry/3888809244"
-      ],
-      "id": "d57c59565271"
-    },
     {
       "original_lang": "de",
       "title_original": "Mehr als K-Pop: Koreanische Kultur erleben",
