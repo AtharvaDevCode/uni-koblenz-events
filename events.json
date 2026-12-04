@@ -1,73 +1,7 @@
 {
-  "last_updated": "2026-12-03T08:02:27",
-  "count": 71,
+  "last_updated": "2026-12-04T15:13:54",
+  "count": 68,
   "events": [
-    {
-      "original_lang": "de",
-      "title_original": "Täglicher Glühweinausschank am Mikadoplatz",
-      "title_en": "Daily mulled wine stand at Mikadoplatz",
-      "description_original": "Glühwein wird täglich von 12:00 bis 15:00 Uhr am Mikadoplatz ausgeschenkt – faire Preise und gute Stimmung.",
-      "description_en": "Mulled wine is served daily from 12:00 to 15:00 at Mikadoplatz – affordable prices and a friendly atmosphere.",
-      "event_language": "DE",
-      "category": "Social & Parties",
-      "start_datetime": "2026-12-03T12:00:00",
-      "end_datetime": "2026-12-03T15:00:00",
-      "location": "Mikadoplatz",
-      "registration_required": false,
-      "registration_url": null,
-      "is_free": true,
-      "sources": [
-        "WinterUni 2026"
-      ],
-      "source_urls": [
-        "https://www.uni-koblenz.de/de/ssv/asta/referate/sommeruni/winteruni26"
-      ],
-      "id": "11873cce7cd2"
-    },
-    {
-      "original_lang": "de",
-      "title_original": "International Food Corner",
-      "title_en": "International Food Corner",
-      "description_original": "Veranstaltung des AStA-Referats International, bei der Studierende regionale Gerichte präsentieren können. Alle Speisen werden kostenlos angeboten.",
-      "description_en": "Event by the AStA International department where students can present regional dishes. All food is offered for free.",
-      "event_language": "DE",
-      "category": "International",
-      "start_datetime": "2026-12-03T13:30:00",
-      "end_datetime": "2026-12-03T15:30:00",
-      "location": "Raum D-Foyer",
-      "registration_required": false,
-      "registration_url": null,
-      "is_free": true,
-      "sources": [
-        "WinterUni 2026"
-      ],
-      "source_urls": [
-        "https://www.uni-koblenz.de/de/ssv/asta/referate/sommeruni/winteruni26"
-      ],
-      "id": "2834c8382762"
-    },
-    {
-      "original_lang": "de",
-      "title_original": "Theme-Party: Harry Potter in der Studikneipe",
-      "title_en": "Theme Party: Harry Potter in the Student Bar",
-      "description_original": "Magischer Abend in der Studikneipe Florinsmarkt mit Hauszugehörigkeit durch den sprechenden Hut, vier DJs und Shots. Eintritt 3€, Einnahmen an queer&transfriendly-Orgas.",
-      "description_en": "Magical evening at the Florinsmarkt student bar with house sorting by the Sorting Hat, four DJs, and shots. Entry 3€, proceeds to queer & trans-friendly organizations.",
-      "event_language": "Neutral",
-      "category": "Social & Parties",
-      "start_datetime": "2026-12-03T20:00:00",
-      "end_datetime": "2026-12-04T01:00:00",
-      "location": "Studikneipe Florinsmarkt",
-      "registration_required": false,
-      "registration_url": null,
-      "is_free": false,
-      "sources": [
-        "WinterUni 2026"
-      ],
-      "source_urls": [
-        "https://www.uni-koblenz.de/de/ssv/asta/referate/sommeruni/winteruni26"
-      ],
-      "id": "454440f4d606"
-    },
     {
       "original_lang": "de",
       "title_original": "Wissenschaftliche Paper schreiben",
