@@ -1,29 +1,7 @@
 {
-  "last_updated": "2026-12-05T15:51:57",
-  "count": 62,
+  "last_updated": "2026-12-06T15:52:59",
+  "count": 61,
   "events": [
-    {
-      "original_lang": "de",
-      "title_original": "Ausflug EPG Baskets",
-      "title_en": "EPG Baskets Game",
-      "description_original": "Basketball auf höchstem Niveau in der 2. Bundesliga, die Baskets Koblenz begrüßen die PSK Lions zum Heimspiel in der EPG-Arena.",
-      "description_en": "Watch the EPG Baskets play against the PSK Lions at the EPG Arena.",
-      "event_language": "Neutral",
-      "category": "Sports & Games",
-      "start_datetime": "2026-12-05T19:30:00",
-      "end_datetime": "2026-12-05T23:59:59",
-      "location": "EPG-Arena auf dem Oberwerth (Jupp-Gauchel-Straße 10, 56075 Koblenz)",
-      "registration_required": false,
-      "registration_url": null,
-      "is_free": null,
-      "sources": [
-        "Uni Koblenz Calendar"
-      ],
-      "source_urls": [
-        "https://www.uni-koblenz.de/de/ssv/asta/aktuelles/termine/ausflug-epg-baskets"
-      ],
-      "id": "4a4477cf0f02"
-    },
     {
       "original_lang": "de",
       "title_original": "25. StuPa-Sitzung",
