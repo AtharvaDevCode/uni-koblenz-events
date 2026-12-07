@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-06T15:52:59",
-  "count": 61,
+  "last_updated": "2026-12-07T20:04:11",
+  "count": 69,
   "events": [
     {
       "original_lang": "de",
@@ -91,6 +91,28 @@
       "id": "5d04d122ec9b"
     },
     {
+      "original_lang": "de",
+      "title_original": "Konstituierende Sitzung des 04. Studierendenparlaments",
+      "title_en": "Constituting Session of the 4th Student Parliament",
+      "description_original": "Hochschulöffentliche Sitzung",
+      "description_en": "Public university session to establish the new student parliament.",
+      "event_language": "DE",
+      "category": "Politics & Admin",
+      "start_datetime": "2026-12-09T12:00:00",
+      "end_datetime": "2026-12-09T23:59:59",
+      "location": "F 312",
+      "registration_required": false,
+      "registration_url": null,
+      "is_free": null,
+      "sources": [
+        "Uni Koblenz Calendar"
+      ],
+      "source_urls": [
+        "https://www.uni-koblenz.de/de/ssv/stupa/sitzungen/konstituierende-sitzung-des-04-studierendenparlaments"
+      ],
+      "id": "95fda5b01b41"
+    },
+    {
       "original_lang": "mixed",
       "title_original": "🎄❄️ THE ERSTI CHRISTMASPARTY IS BACK! 🪩[10.12.2026]",
       "title_en": "🎄❄️ THE ERSTI CHRISTMAS PARTY IS BACK! 🪩 [Dec 10, 2026]",
@@ -114,6 +136,50 @@
     },
     {
       "original_lang": "de",
+      "title_original": "Wissenschaftliche Paper schreiben",
+      "title_en": "Writing Scientific Papers",
+      "description_original": "Ein zweiteiliger digitaler Workshop für Promovierende und wissenschaftliche Mitarbeitende",
+      "description_en": "A two-part digital workshop for doctoral candidates and research staff on how to write scientific papers.",
+      "event_language": "DE",
+      "category": "Academic & Workshops",
+      "start_datetime": "2026-12-10T09:00:00",
+      "end_datetime": "2026-12-11T13:00:00",
+      "location": "Videokonferenz",
+      "registration_required": false,
+      "registration_url": null,
+      "is_free": null,
+      "sources": [
+        "Uni Koblenz Calendar"
+      ],
+      "source_urls": [
+        "https://www.uni-koblenz.de/de/ifgpz/das-ifgpz/veranstaltungen/wissenschaftliche-paper-schreiben-dez-26"
+      ],
+      "id": "b7ee2430e7ba"
+    },
+    {
+      "original_lang": "de",
+      "title_original": "Wissenschaftliche Paper schreiben",
+      "title_en": "Writing Scientific Papers",
+      "description_original": "Ein zweiteiliger digitaler Workshop für Promovierende und wissenschaftliche Mitarbeitende, der die Schritte zum Erarbeiten einer wissenschaftlichen Publikation vermittelt.",
+      "description_en": "A two‑part digital workshop for PhD candidates and scientific staff, covering the steps to develop a scientific publication.",
+      "event_language": "EN",
+      "category": "Academic & Workshops",
+      "start_datetime": "2026-12-10T09:00:00",
+      "end_datetime": "2026-12-10T13:00:00",
+      "location": "Videokonferenz",
+      "registration_required": true,
+      "registration_url": "https://www.uni-koblenz.de/de/ifgpz/das-ifgpz/veranstaltungen/wissenschaftliche-paper-schreiben-dez-26",
+      "is_free": null,
+      "sources": [
+        "Wissenschaftliche Paper schreiben"
+      ],
+      "source_urls": [
+        "https://www.uni-koblenz.de/de/ifgpz/das-ifgpz/veranstaltungen/wissenschaftliche-paper-schreiben-dez-26"
+      ],
+      "id": "b7ee2430e7ba"
+    },
+    {
+      "original_lang": "de",
       "title_original": "Equality Bites - Gleichstellung zum Mittagessen",
       "title_en": "Equality Bites – Equality Over Lunch",
       "description_original": "12.11.2026 - 11.02.2027",
@@ -130,7 +196,8 @@
         "Uni Koblenz Calendar"
       ],
       "source_urls": [
-        "https://www.uni-koblenz.de/de/fuer-alle/equality-bites-gleichstellung-zum-mittagessen"
+        "https://www.uni-koblenz.de/de/fuer-alle/equality-bites-gleichstellung-zum-mittagessen",
+        "https://www.uni-koblenz.de/de/fuer-alle/veranstlatungen/equality-bites-gleichstellung-zum-mittagessen"
       ],
       "id": "9a0912580070"
     },
@@ -155,6 +222,28 @@
         "https://www.uni-koblenz.de/de/zifet/projekte/knowledge-and-technology-transfer-exchange-kttx-forum/kttx-forum-vol1"
       ],
       "id": "19612524f28d"
+    },
+    {
+      "original_lang": "de",
+      "title_original": "Wissenschaftliche Paper schreiben",
+      "title_en": "Writing Scientific Papers",
+      "description_original": "Ein zweiteiliger digitaler Workshop für Promovierende und wissenschaftliche Mitarbeitende, der die Schritte zum Erarbeiten einer wissenschaftlichen Publikation vermittelt.",
+      "description_en": "A two‑part digital workshop for PhD candidates and scientific staff, covering the steps to develop a scientific publication.",
+      "event_language": "EN",
+      "category": "Academic & Workshops",
+      "start_datetime": "2026-12-11T09:00:00",
+      "end_datetime": "2026-12-11T13:00:00",
+      "location": "Videokonferenz",
+      "registration_required": true,
+      "registration_url": "https://www.uni-koblenz.de/de/ifgpz/das-ifgpz/veranstaltungen/wissenschaftliche-paper-schreiben-dez-26",
+      "is_free": null,
+      "sources": [
+        "Wissenschaftliche Paper schreiben"
+      ],
+      "source_urls": [
+        "https://www.uni-koblenz.de/de/ifgpz/das-ifgpz/veranstaltungen/wissenschaftliche-paper-schreiben-dez-26"
+      ],
+      "id": "0faff2504680"
     },
     {
       "original_lang": "mixed",
@@ -221,6 +310,29 @@
         "https://www.uni-koblenz.de/de/ifgpz/das-ifgpz/promotionsbetreuung/die-betreuungsvereinbarung-einsetzen-dez-26"
       ],
       "id": "faf482fc0ed5"
+    },
+    {
+      "original_lang": "de",
+      "title_original": "Pazifizierung und Polarisierung: Interdisziplinäre Ringvorlesung zu Friedens- und Konfliktforschung",
+      "title_en": "Pacification and Polarization: Interdisciplinary Lecture Series on Peace and Conflict Research",
+      "description_original": "Interdisziplinäre Ringvorlesung zum Thema Friedens- und Konfliktforschung, stattfindend vom 14.12.2026 bis 25.01.2027 online via Zoom.",
+      "description_en": "Interdisciplinary lecture series on peace and conflict research, taking place from 14 Dec 2026 to 25 Jan 2027 online via Zoom.",
+      "event_language": "DE",
+      "category": "Academic & Workshops",
+      "start_datetime": "2026-12-14T11:00:00",
+      "end_datetime": "2027-01-25T12:00:00",
+      "location": "online",
+      "registration_required": true,
+      "registration_url": "https://www.uni-koblenz.de/de/fuer-alle/veranstlatungen/pazifizierung-und-polarisierung-interdisziplinaere-ringvorlesung-zu-friedens-und-konfliktforschung",
+      "is_free": true,
+      "sources": [
+        "Uni Koblenz Calendar",
+        "Pazifizierung und Polarisierung: Interdisziplinäre Ringvorlesung zu Friedens- und Konfliktforschung"
+      ],
+      "source_urls": [
+        "https://www.uni-koblenz.de/de/fuer-alle/veranstlatungen/pazifizierung-und-polarisierung-interdisziplinaere-ringvorlesung-zu-friedens-und-konfliktforschung"
+      ],
+      "id": "144cbdc59a7d"
     },
     {
       "original_lang": "de",
@@ -779,6 +891,53 @@
     },
     {
       "original_lang": "de",
+      "title_original": "Infoveranstaltung zum Fernstudiengang Energiemanagement M.Sc.",
+      "title_en": "Information Session for Distance Learning Program in Energy Management M.Sc.",
+      "description_original": "Kostenlose Online-Veranstaltung zum Fernstudiengang MBA - Master of Business Administration ",
+      "description_en": "Free online event for the distance learning program MBA - Master of Business Administration.",
+      "event_language": "DE",
+      "category": "Academic & Workshops",
+      "start_datetime": "2027-01-21T12:00:00",
+      "end_datetime": "2027-01-21T23:59:59",
+      "location": "https://zfuw-org.zoom-x.de/j/67317336071?pwd=Q0tGa3hYTUJMNHlDV1VHMnFRRUl4UT09",
+      "registration_required": false,
+      "registration_url": null,
+      "is_free": true,
+      "sources": [
+        "Uni Koblenz Calendar"
+      ],
+      "source_urls": [
+        "https://www.uni-koblenz.de/de/zfuw/beratung/termine/online-info-veranstaltung-master-fernstudiengang-energiemanagement",
+        "https://www.uni-koblenz.de/de/zfuw/beratung/termine/online-info-veranstaltung-personal-und-organisation",
+        "https://www.uni-koblenz.de/de/zfuw/beratung/termine/online-info-veranstaltung-master-of-business-administration",
+        "https://www.uni-koblenz.de/de/zfuw/beratung/termine/online-info-veranstaltung-angewandte-umweltwissenschaften"
+      ],
+      "id": "5aff71d8f24b"
+    },
+    {
+      "original_lang": "de",
+      "title_original": "Mentale Gesundheit für Lehrkräfte: Die mentale Gesundheit von Schüler*innen im Unterricht fördern",
+      "title_en": "Mental Health for Teachers: Promoting the Mental Health of Students in the Classroom",
+      "description_original": "22.01.2027",
+      "description_en": "Workshop on January 22, 2027, focusing on promoting student mental health in the classroom.",
+      "event_language": "DE",
+      "category": "Academic & Workshops",
+      "start_datetime": "2027-01-22T14:00:00",
+      "end_datetime": "2027-01-22T18:00:00",
+      "location": null,
+      "registration_required": false,
+      "registration_url": null,
+      "is_free": null,
+      "sources": [
+        "Uni Koblenz Calendar"
+      ],
+      "source_urls": [
+        "https://www.uni-koblenz.de/de/fuer-alle/veranstlatungen/mentale-gesundheit-fuer-lehrkraefte-die-mentale-gesundheit-von-schueler-innen-im-unterricht-foerdern"
+      ],
+      "id": "f4ebebf52a83"
+    },
+    {
+      "original_lang": "de",
       "title_original": "Eignungsprüfung Musik",
       "title_en": "Music Aptitude Test",
       "description_original": "Vom 25.01. bis 29.01.27 finden Eignungsprüfungen für das Lehramtsfach Musik statt. Anmeldeschluss hierfür ist der 03.01.27.",
@@ -821,6 +980,28 @@
         "https://www.uni-koblenz.de/de/ifgpz/das-ifgpz/veranstaltungen/der-naechste-schritt-in-ihrer-wissenschaftlichen-karriere-jan-27"
       ],
       "id": "7b870fb33f44"
+    },
+    {
+      "original_lang": "de",
+      "title_original": "Christof Hamann: Der Schneekönig",
+      "title_en": "Christof Hamann: The Snow King",
+      "description_original": "27.01.2027",
+      "description_en": "Performance by Christof Hamann titled 'The Snow King' on January 27, 2027.",
+      "event_language": "DE",
+      "category": "Social & Parties",
+      "start_datetime": "2027-01-27T18:00:00",
+      "end_datetime": "2027-01-27T23:59:59",
+      "location": "Universität Koblenz, E114",
+      "registration_required": false,
+      "registration_url": null,
+      "is_free": null,
+      "sources": [
+        "Uni Koblenz Calendar"
+      ],
+      "source_urls": [
+        "https://www.uni-koblenz.de/de/fuer-alle/veranstlatungen/christof-hamann-der-schneekoenig"
+      ],
+      "id": "ba15b9e11fd8"
     },
     {
       "original_lang": "de",
