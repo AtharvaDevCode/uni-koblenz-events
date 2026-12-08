@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-07T20:04:11",
-  "count": 69,
+  "last_updated": "2026-12-08T18:56:14",
+  "count": 70,
   "events": [
     {
       "original_lang": "de",
@@ -1532,6 +1532,28 @@
         "https://www.uni-koblenz.de/de/gleichstellung/medien-unbezahlte-sorgearbeit"
       ],
       "id": "522a83275a46"
+    },
+    {
+      "original_lang": "de",
+      "title_original": "Geldanlage und Altersvorsorge für Frauen",
+      "title_en": "Investment and Retirement Planning for Women",
+      "description_original": "Online-Workshop zu den Möglichkeiten der Altersvorsorge und des Vermögensaufbaus",
+      "description_en": "Online workshop on the possibilities of retirement planning and wealth accumulation",
+      "event_language": "DE",
+      "category": "Academic & Workshops",
+      "start_datetime": "2027-11-19T14:00:00",
+      "end_datetime": "2027-11-19T16:00:00",
+      "location": "online",
+      "registration_required": true,
+      "registration_url": "https://www.uni-koblenz.de/de/gleichstellung/geldanlage-und-altersvorsorge-fuer-frauen",
+      "is_free": null,
+      "sources": [
+        "Uni Koblenz Calendar"
+      ],
+      "source_urls": [
+        "https://www.uni-koblenz.de/de/gleichstellung/geldanlage-und-altersvorsorge-fuer-frauen"
+      ],
+      "id": "3f5813c96e97"
     }
   ]
 }
