@@ -1,51 +1,7 @@
 {
-  "last_updated": "2026-12-08T18:56:14",
-  "count": 70,
+  "last_updated": "2026-12-09T21:31:25",
+  "count": 71,
   "events": [
-    {
-      "original_lang": "de",
-      "title_original": "25. StuPa-Sitzung",
-      "title_en": "25th Student Parliament Meeting",
-      "description_original": "Student parliament meeting to discuss current issues and decisions.",
-      "description_en": "Student parliament meeting to discuss current issues and decisions.",
-      "event_language": "DE",
-      "category": "Politics & Admin",
-      "start_datetime": "2026-12-08T14:00:00",
-      "end_datetime": "2026-12-08T16:00:00",
-      "location": "D 238",
-      "registration_required": false,
-      "registration_url": null,
-      "is_free": null,
-      "sources": [
-        "Uni Koblenz Calendar"
-      ],
-      "source_urls": [
-        "https://www.uni-koblenz.de/de/ssv/stupa/sitzungen/25-stupa-sitzung"
-      ],
-      "id": "99526fcc00eb"
-    },
-    {
-      "original_lang": "de",
-      "title_original": "Ohne sie gäb’s keine Energiewende: Role Models und ihr Innovationspotenzial",
-      "title_en": "Without Them There Would Be No Energy Transition: Role Models and Their Innovation Potential",
-      "description_original": "A talk on role models and their potential for innovation in the energy transition.",
-      "description_en": "A talk on role models and their potential for innovation in the energy transition.",
-      "event_language": "DE",
-      "category": "Academic & Workshops",
-      "start_datetime": "2026-12-08T14:00:00",
-      "end_datetime": "2026-12-08T15:00:00",
-      "location": "online",
-      "registration_required": false,
-      "registration_url": null,
-      "is_free": null,
-      "sources": [
-        "Uni Koblenz Calendar"
-      ],
-      "source_urls": [
-        "https://www.uni-koblenz.de/de/fuer-alle/ohne-sie-gaebs-keine-energiewende-role-models-und-ihr-innovationspotenzial"
-      ],
-      "id": "4949cd87b075"
-    },
     {
       "original_lang": "de",
       "title_original": "Coffee Lecture: Open Access und Barrierefreiheit: wissenschaftlich publizieren für alle",
@@ -111,6 +67,28 @@
         "https://www.uni-koblenz.de/de/ssv/stupa/sitzungen/konstituierende-sitzung-des-04-studierendenparlaments"
       ],
       "id": "95fda5b01b41"
+    },
+    {
+      "original_lang": "de",
+      "title_original": "🏳️‍🌈Queerer Stammtisch🏳️‍🌈",
+      "title_en": "Queer Regular Meeting",
+      "description_original": "",
+      "description_en": "",
+      "event_language": "Neutral",
+      "category": "Social & Parties",
+      "start_datetime": "2026-12-09T20:00:00",
+      "end_datetime": "2026-12-09T23:59:59",
+      "location": "Studikneipe Florinsmarkt",
+      "registration_required": false,
+      "registration_url": null,
+      "is_free": true,
+      "sources": [
+        "Uni Koblenz Calendar"
+      ],
+      "source_urls": [
+        "https://www.uni-koblenz.de/de/ssv/asta/aktuelles/termine/queerer-stammtisch-1"
+      ],
+      "id": "b467c9fe0171"
     },
     {
       "original_lang": "mixed",
@@ -602,6 +580,28 @@
     },
     {
       "original_lang": "de",
+      "title_original": "\"Wessen Störung stört?\" - Interdisziplinäre Antrittsvorlesung",
+      "title_en": "\"Whose Disturbance Disturbs?\" - Interdisciplinary Inaugural Lecture",
+      "description_original": "11.01.2027",
+      "description_en": "January 11, 2027",
+      "event_language": "DE",
+      "category": "Academic & Workshops",
+      "start_datetime": "2027-01-11T18:00:00",
+      "end_datetime": "2027-01-11T20:00:00",
+      "location": "Universität Koblenz, D239",
+      "registration_required": false,
+      "registration_url": null,
+      "is_free": true,
+      "sources": [
+        "Uni Koblenz Calendar"
+      ],
+      "source_urls": [
+        "https://www.uni-koblenz.de/de/fuer-alle/veranstlatungen/wessen-stoerung-stoert-interdisziplinaere-antrittsvorlesung"
+      ],
+      "id": "809e141f1f5a"
+    },
+    {
+      "original_lang": "de",
       "title_original": "Balancierung von Studium und Pflege",
       "title_en": "Balancing Studies and Caregiving",
       "description_original": "Vortrag von Prof. Dr. Inken Lind (TH Köln) über die Herausforderungen und Bedarfe von Studierenden und wissenschaftlichem Personal mit Pflegeverantwortung. Eine Anmeldung ist nicht erforderlich.",
@@ -756,6 +756,28 @@
         "https://www.uni-koblenz.de/de/ikarus/careerservice/termine/connectcreate190127"
       ],
       "id": "2488efad8a66"
+    },
+    {
+      "original_lang": "de",
+      "title_original": "Wissenschaftliche Paper schreiben",
+      "title_en": "Writing Scientific Papers",
+      "description_original": "Ein zweiteiliger digitaler Workshop für Promovierende und wissenschaftliche Mitarbeitende",
+      "description_en": "A two-part digital workshop for PhD candidates and research staff",
+      "event_language": "DE",
+      "category": "Academic & Workshops",
+      "start_datetime": "2027-01-20T00:00:00",
+      "end_datetime": "2027-01-20T23:59:59",
+      "location": "Videokonferenz",
+      "registration_required": false,
+      "registration_url": null,
+      "is_free": true,
+      "sources": [
+        "Uni Koblenz Calendar"
+      ],
+      "source_urls": [
+        "https://www.uni-koblenz.de/de/ifgpz/das-ifgpz/veranstaltungen/wissenschaftliche-paper-schreiben-dez-26"
+      ],
+      "id": "a5f294274ee2"
     },
     {
       "original_lang": "de",
