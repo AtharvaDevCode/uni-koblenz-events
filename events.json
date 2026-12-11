@@ -1,118 +1,7 @@
 {
-  "last_updated": "2026-12-10T23:20:02",
-  "count": 67,
+  "last_updated": "2026-12-11T23:50:45",
+  "count": 63,
   "events": [
-    {
-      "original_lang": "mixed",
-      "title_original": "🎄❄️ THE ERSTI CHRISTMASPARTY IS BACK! 🪩[10.12.2026]",
-      "title_en": "🎄❄️ THE ERSTI CHRISTMAS PARTY IS BACK! 🪩 [Dec 10, 2026]",
-      "description_original": "Christmas party for first‑year students, featuring music and festive activities.",
-      "description_en": "Christmas party for first‑year students, featuring music and festive activities.",
-      "event_language": "Neutral",
-      "category": "Social & Parties",
-      "start_datetime": "2026-12-10T00:00:00",
-      "end_datetime": null,
-      "location": null,
-      "registration_required": false,
-      "registration_url": null,
-      "is_free": null,
-      "sources": [
-        "AStA Newsletter"
-      ],
-      "source_urls": [
-        "https://asta-newsletter.uni-koblenz.de/archiv/asta-newsletter-2026-14-11"
-      ],
-      "id": "ebb7c3bf0e88"
-    },
-    {
-      "original_lang": "de",
-      "title_original": "Wissenschaftliche Paper schreiben",
-      "title_en": "Writing Scientific Papers",
-      "description_original": "Ein zweiteiliger digitaler Workshop für Promovierende und wissenschaftliche Mitarbeitende",
-      "description_en": "A two-part digital workshop for doctoral candidates and research staff on how to write scientific papers.",
-      "event_language": "DE",
-      "category": "Academic & Workshops",
-      "start_datetime": "2026-12-10T09:00:00",
-      "end_datetime": "2026-12-11T13:00:00",
-      "location": "Videokonferenz",
-      "registration_required": false,
-      "registration_url": null,
-      "is_free": null,
-      "sources": [
-        "Uni Koblenz Calendar"
-      ],
-      "source_urls": [
-        "https://www.uni-koblenz.de/de/ifgpz/das-ifgpz/veranstaltungen/wissenschaftliche-paper-schreiben-dez-26"
-      ],
-      "id": "b7ee2430e7ba"
-    },
-    {
-      "original_lang": "de",
-      "title_original": "Wissenschaftliche Paper schreiben",
-      "title_en": "Writing Scientific Papers",
-      "description_original": "Ein zweiteiliger digitaler Workshop für Promovierende und wissenschaftliche Mitarbeitende, der die Schritte zum Erarbeiten einer wissenschaftlichen Publikation vermittelt.",
-      "description_en": "A two‑part digital workshop for PhD candidates and scientific staff, covering the steps to develop a scientific publication.",
-      "event_language": "EN",
-      "category": "Academic & Workshops",
-      "start_datetime": "2026-12-10T09:00:00",
-      "end_datetime": "2026-12-10T13:00:00",
-      "location": "Videokonferenz",
-      "registration_required": true,
-      "registration_url": "https://www.uni-koblenz.de/de/ifgpz/das-ifgpz/veranstaltungen/wissenschaftliche-paper-schreiben-dez-26",
-      "is_free": null,
-      "sources": [
-        "Wissenschaftliche Paper schreiben"
-      ],
-      "source_urls": [
-        "https://www.uni-koblenz.de/de/ifgpz/das-ifgpz/veranstaltungen/wissenschaftliche-paper-schreiben-dez-26"
-      ],
-      "id": "b7ee2430e7ba"
-    },
-    {
-      "original_lang": "de",
-      "title_original": "Equality Bites - Gleichstellung zum Mittagessen",
-      "title_en": "Equality Bites – Equality Over Lunch",
-      "description_original": "12.11.2026 - 11.02.2027",
-      "description_en": "Online lunch series from 10 December 2026 to 11 February 2027 discussing equality topics.",
-      "event_language": "DE",
-      "category": "Social & Parties",
-      "start_datetime": "2026-12-10T12:00:00",
-      "end_datetime": "2027-02-11T13:00:00",
-      "location": "online",
-      "registration_required": false,
-      "registration_url": null,
-      "is_free": true,
-      "sources": [
-        "Uni Koblenz Calendar"
-      ],
-      "source_urls": [
-        "https://www.uni-koblenz.de/de/fuer-alle/equality-bites-gleichstellung-zum-mittagessen",
-        "https://www.uni-koblenz.de/de/fuer-alle/veranstlatungen/equality-bites-gleichstellung-zum-mittagessen"
-      ],
-      "id": "9a0912580070"
-    },
-    {
-      "original_lang": "en",
-      "title_original": "KTTx-Forum I: Lessons Learned from the Scholarly Literature on Technology Transfer and Academic Entrepreneurship (TT-AE) and New Directions",
-      "title_en": "KTTx-Forum I: Lessons Learned from the Scholarly Literature on Technology Transfer and Academic Entrepreneurship (TT-AE) and New Directions",
-      "description_original": "What have we learned from more than two decades of research on technology transfer and academic entrepreneurship, and where should the field go next?",
-      "description_en": "What have we learned from more than two decades of research on technology transfer and academic entrepreneurship, and where should the field go next?",
-      "event_language": "EN",
-      "category": "Academic & Workshops",
-      "start_datetime": "2026-12-10T13:00:00",
-      "end_datetime": "2026-12-10T14:30:00",
-      "location": "Online - Zoom",
-      "registration_required": true,
-      "registration_url": "https://www.uni-koblenz.de",
-      "is_free": null,
-      "sources": [
-        "Uni Koblenz Calendar"
-      ],
-      "source_urls": [
-        "https://www.uni-koblenz.de/de/zifet/projekte/knowledge-and-technology-transfer-exchange-kttx-forum/kttx-forum-vol1"
-      ],
-      "id": "19612524f28d"
-    },
     {
       "original_lang": "de",
       "title_original": "Wissenschaftliche Paper schreiben",
@@ -335,6 +224,28 @@
         "https://asta-newsletter.uni-koblenz.de/archiv/asta-newsletter-2026-14-11"
       ],
       "id": "06dff72e970f"
+    },
+    {
+      "original_lang": "en",
+      "title_original": "Prof. Cristiano Rodrigues: Divided Victory: Brazil's 2026 Elections and the Future of Left and Right in Polarized Democracies",
+      "title_en": "Prof. Cristiano Rodrigues: Divided Victory: Brazil's 2026 Elections and the Future of Left and Right in Polarized Democracies",
+      "description_original": "",
+      "description_en": "",
+      "event_language": "EN",
+      "category": "Academic & Workshops",
+      "start_datetime": "2026-12-15T18:15:00",
+      "end_datetime": "2026-12-15T19:45:00",
+      "location": "E312",
+      "registration_required": false,
+      "registration_url": null,
+      "is_free": null,
+      "sources": [
+        "Uni Koblenz Calendar"
+      ],
+      "source_urls": [
+        "https://www.uni-koblenz.de/de/philologie-kulturwissenschaften/kulturwissenschaft/prof-cristiano-rodrigues-divided-victory-brazils-2026-elections-and-the-future-of-left-and-right-in-polarized-democracies"
+      ],
+      "id": "af2523f00dff"
     },
     {
       "original_lang": "de",
