@@ -1,29 +1,7 @@
 {
-  "last_updated": "2026-12-11T23:50:45",
-  "count": 63,
+  "last_updated": "2026-12-12T22:36:16",
+  "count": 62,
   "events": [
-    {
-      "original_lang": "de",
-      "title_original": "Wissenschaftliche Paper schreiben",
-      "title_en": "Writing Scientific Papers",
-      "description_original": "Ein zweiteiliger digitaler Workshop für Promovierende und wissenschaftliche Mitarbeitende, der die Schritte zum Erarbeiten einer wissenschaftlichen Publikation vermittelt.",
-      "description_en": "A two‑part digital workshop for PhD candidates and scientific staff, covering the steps to develop a scientific publication.",
-      "event_language": "EN",
-      "category": "Academic & Workshops",
-      "start_datetime": "2026-12-11T09:00:00",
-      "end_datetime": "2026-12-11T13:00:00",
-      "location": "Videokonferenz",
-      "registration_required": true,
-      "registration_url": "https://www.uni-koblenz.de/de/ifgpz/das-ifgpz/veranstaltungen/wissenschaftliche-paper-schreiben-dez-26",
-      "is_free": null,
-      "sources": [
-        "Wissenschaftliche Paper schreiben"
-      ],
-      "source_urls": [
-        "https://www.uni-koblenz.de/de/ifgpz/das-ifgpz/veranstaltungen/wissenschaftliche-paper-schreiben-dez-26"
-      ],
-      "id": "0faff2504680"
-    },
     {
       "original_lang": "mixed",
       "title_original": "🦋🎭✨ WINTERBALL 2026 - WELCOME TO THE GOLDEN TWENTIES! ✨🥂🦋",
