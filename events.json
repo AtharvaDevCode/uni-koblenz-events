@@ -1,74 +1,7 @@
 {
-  "last_updated": "2026-12-13T22:04:47",
-  "count": 61,
+  "last_updated": "2026-12-15T02:27:57",
+  "count": 59,
   "events": [
-    {
-      "original_lang": "de",
-      "title_original": "Self-Regulation and Reflective Practice in Teacher Education",
-      "title_en": "Self-Regulation and Reflective Practice in Teacher Education",
-      "description_original": "Teaching can be rewarding, but it also comes with many challenges, such as managing stress, dealing with performance pressure and feedback, handling emotional situations, or questioning your future as a teacher.",
-      "description_en": "Teaching can be rewarding, but it also comes with many challenges, such as managing stress, dealing with performance pressure and feedback, handling emotional situations, or questioning your future as a teacher.",
-      "event_language": "EN",
-      "category": "Academic & Workshops",
-      "start_datetime": "2026-12-13T12:00:00",
-      "end_datetime": "2026-12-13T14:00:00",
-      "location": "Room F-312",
-      "registration_required": true,
-      "registration_url": "https://www.uni-koblenz.de/de/zfl/veranstaltungen/fortbildungen-und-workshops/wintersemester-2026-27/self-regulation",
-      "is_free": true,
-      "sources": [
-        "Self-Regulation and Reflective  Practice in Teacher Education"
-      ],
-      "source_urls": [
-        "https://www.uni-koblenz.de/de/zfl/veranstaltungen/fortbildungen-und-workshops/wintersemester-2026-27/self-regulation"
-      ],
-      "id": "18235b06c259"
-    },
-    {
-      "original_lang": "de",
-      "title_original": "Die Betreuungsvereinbarung einsetzen",
-      "title_en": "Implementing the Supervision Agreement",
-      "description_original": "Eine digitale Informationsveranstaltung für Promotionsinteressierte und Promovierende",
-      "description_en": "A digital information event for prospective and current PhD candidates.",
-      "event_language": "DE",
-      "category": "Academic & Workshops",
-      "start_datetime": "2026-12-14T11:00:00",
-      "end_datetime": "2026-12-14T13:00:00",
-      "location": "Videokonferenz",
-      "registration_required": false,
-      "registration_url": null,
-      "is_free": true,
-      "sources": [
-        "Uni Koblenz Calendar"
-      ],
-      "source_urls": [
-        "https://www.uni-koblenz.de/de/ifgpz/das-ifgpz/promotionsbetreuung/die-betreuungsvereinbarung-einsetzen-dez-26"
-      ],
-      "id": "faf482fc0ed5"
-    },
-    {
-      "original_lang": "de",
-      "title_original": "Pazifizierung und Polarisierung: Interdisziplinäre Ringvorlesung zu Friedens- und Konfliktforschung",
-      "title_en": "Pacification and Polarization: Interdisciplinary Lecture Series on Peace and Conflict Research",
-      "description_original": "Interdisziplinäre Ringvorlesung zum Thema Friedens- und Konfliktforschung, stattfindend vom 14.12.2026 bis 25.01.2027 online via Zoom.",
-      "description_en": "Interdisciplinary lecture series on peace and conflict research, taking place from 14 Dec 2026 to 25 Jan 2027 online via Zoom.",
-      "event_language": "DE",
-      "category": "Academic & Workshops",
-      "start_datetime": "2026-12-14T11:00:00",
-      "end_datetime": "2027-01-25T12:00:00",
-      "location": "online",
-      "registration_required": true,
-      "registration_url": "https://www.uni-koblenz.de/de/fuer-alle/veranstlatungen/pazifizierung-und-polarisierung-interdisziplinaere-ringvorlesung-zu-friedens-und-konfliktforschung",
-      "is_free": true,
-      "sources": [
-        "Uni Koblenz Calendar",
-        "Pazifizierung und Polarisierung: Interdisziplinäre Ringvorlesung zu Friedens- und Konfliktforschung"
-      ],
-      "source_urls": [
-        "https://www.uni-koblenz.de/de/fuer-alle/veranstlatungen/pazifizierung-und-polarisierung-interdisziplinaere-ringvorlesung-zu-friedens-und-konfliktforschung"
-      ],
-      "id": "144cbdc59a7d"
-    },
     {
       "original_lang": "de",
       "title_original": "Literaturverwaltung mit Zotero",
@@ -202,6 +135,28 @@
         "https://www.uni-koblenz.de/de/philologie-kulturwissenschaften/kulturwissenschaft/prof-cristiano-rodrigues-divided-victory-brazils-2026-elections-and-the-future-of-left-and-right-in-polarized-democracies"
       ],
       "id": "af2523f00dff"
+    },
+    {
+      "original_lang": "en",
+      "title_original": "Walk & Talk // 16 December 2026",
+      "title_en": "Walk & Talk // 16 December 2026",
+      "description_original": "Join us for our upcoming Walk & Talk event in December! 🌿 A great chance to practise your English in a relaxed, real-life setting, meet other students, and take a lovely break along the Moselle.",
+      "description_en": "Join us for our upcoming Walk & Talk event in December! 🌿 A great chance to practise your English in a relaxed, real-life setting, meet other students, and take a lovely break along the Moselle.",
+      "event_language": "EN",
+      "category": "International",
+      "start_datetime": "2026-12-16T12:30:00",
+      "end_datetime": "2026-12-16T13:30:00",
+      "location": "F Building",
+      "registration_required": true,
+      "registration_url": "https://www.uni-koblenz.de",
+      "is_free": null,
+      "sources": [
+        "Uni Koblenz Calendar"
+      ],
+      "source_urls": [
+        "https://www.uni-koblenz.de/de/philologie-kulturwissenschaften/anglistik/anglistik-amerikanistik/aktuelles/walk-and-talk"
+      ],
+      "id": "6581c14f04bc"
     },
     {
       "original_lang": "de",
