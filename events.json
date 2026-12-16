@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-16T02:31:57",
-  "count": 55,
+  "last_updated": "2026-12-16T17:28:37",
+  "count": 57,
   "events": [
     {
       "original_lang": "en",
@@ -67,6 +67,28 @@
         "https://asta-newsletter.uni-koblenz.de/archiv/asta-newsletter-2026-14-11"
       ],
       "id": "0d77830a330d"
+    },
+    {
+      "original_lang": "de",
+      "title_original": "2te außerordentliche StuPa Sitzung der 4.Legislatur",
+      "title_en": "2nd Extraordinary Student Parliament Session of the 4th Legislature",
+      "description_original": "Datum: Donnerstag, der 17.12.2026  Uhrzeit: 12 Uhr c.t.,  Raum: F 522",
+      "description_en": "Date: Thursday, 17 December 2026, Time: 12:00 (central time), Room: F 522",
+      "event_language": "DE",
+      "category": "Politics & Admin",
+      "start_datetime": "2026-12-17T12:15:00",
+      "end_datetime": "2026-12-17T23:59:59",
+      "location": null,
+      "registration_required": false,
+      "registration_url": null,
+      "is_free": null,
+      "sources": [
+        "Uni Koblenz Calendar"
+      ],
+      "source_urls": [
+        "https://www.uni-koblenz.de/de/ssv/stupa/sitzungen/2te-ausserordentliche-stupa-sitzung-der-4-legislatur"
+      ],
+      "id": "ed33933e05ca"
     },
     {
       "original_lang": "de",
@@ -577,7 +599,9 @@
         "https://www.uni-koblenz.de/de/zfuw/beratung/termine/online-info-veranstaltung-personal-und-organisation",
         "https://www.uni-koblenz.de/de/zfuw/beratung/termine/online-info-veranstaltung-master-of-business-administration",
         "https://www.uni-koblenz.de/de/zfuw/beratung/termine/online-info-veranstaltung-angewandte-umweltwissenschaften",
-        "https://www.uni-koblenz.de/de/zfuw/beratung/termine/info-veranstaltung-master-fernstudiengang-master-fernstudiengang-psy"
+        "https://www.uni-koblenz.de/de/zfuw/beratung/termine/info-veranstaltung-master-fernstudiengang-master-fernstudiengang-psy",
+        "https://www.uni-koblenz.de/de/zfuw/beratung/termine/info-veranstaltung-master-fernstudiengang-inklusion-und-schule",
+        "https://www.uni-koblenz.de/de/zfuw/beratung/termine/online-info-veranstaltung-master-of-business-administration_2"
       ],
       "id": "5aff71d8f24b"
     },
@@ -647,6 +671,28 @@
         "https://www.uni-koblenz.de/de/ifgpz/das-ifgpz/veranstaltungen/der-naechste-schritt-in-ihrer-wissenschaftlichen-karriere-jan-27"
       ],
       "id": "7b870fb33f44"
+    },
+    {
+      "original_lang": "de",
+      "title_original": "Informationsveranstaltung Modulprüfung M2 BiWi",
+      "title_en": "Information Session for the M2 BiWi Module Examination",
+      "description_original": "Gemeinsame Informationsveranstaltung von Fachschaftsvertretung und Institut zur Modulabschlussprüfung",
+      "description_en": "Joint information session by the student council and institute about the module final exam.",
+      "event_language": "DE",
+      "category": "Academic & Workshops",
+      "start_datetime": "2027-01-27T12:30:00",
+      "end_datetime": "2027-01-27T13:30:00",
+      "location": "D 028",
+      "registration_required": false,
+      "registration_url": null,
+      "is_free": true,
+      "sources": [
+        "Uni Koblenz Calendar"
+      ],
+      "source_urls": [
+        "https://www.uni-koblenz.de/de/ssv/fachschaften/bildungswissenschaften/informationsveranstaltung-modulpruefung-m2-biwi"
+      ],
+      "id": "3037771e6681"
     },
     {
       "original_lang": "de",
