@@ -1,141 +1,7 @@
 {
-  "last_updated": "2026-12-15T02:27:57",
-  "count": 59,
+  "last_updated": "2026-12-16T02:31:57",
+  "count": 55,
   "events": [
-    {
-      "original_lang": "de",
-      "title_original": "Literaturverwaltung mit Zotero",
-      "title_en": "Literature Management with Zotero",
-      "description_original": "In dem Workshop werden die Grundlagen und hilfreiche Tipps zur Literaturverwaltungssoftware Zotero vermittelt.",
-      "description_en": "The workshop teaches the basics and helpful tips for the literature management software Zotero.",
-      "event_language": "DE",
-      "category": "Academic & Workshops",
-      "start_datetime": "2026-12-15T13:00:00",
-      "end_datetime": "2026-12-15T14:30:00",
-      "location": "Bibliothek",
-      "registration_required": false,
-      "registration_url": null,
-      "is_free": true,
-      "sources": [
-        "Uni Koblenz Calendar"
-      ],
-      "source_urls": [
-        "https://www.uni-koblenz.de/de/bibliothek/ub-vor-ort/schulungen/termine/tmp/literaturverwaltung-mit-zotero"
-      ],
-      "id": "5f393aad261b"
-    },
-    {
-      "original_lang": "de",
-      "title_original": "Einladung zur Auftaktveranstaltung des Familienservices",
-      "title_en": "Invitation to the Kick-off Event of the Family Service",
-      "description_original": "Vorstellung des neuen Familienservices der Universität Koblenz mit Informationen, Sekt, Snacks und Kinderbetreuung am 15. Dezember von 15:00 bis 17:00 Uhr.",
-      "description_en": "Presentation of the new Family Service at the University of Koblenz with information, sparkling wine, snacks and childcare on 15 December from 15:00 to 17:00.",
-      "event_language": "DE",
-      "category": "Social & Parties",
-      "start_datetime": "2026-12-15T15:00:00",
-      "end_datetime": "2026-12-15T17:00:00",
-      "location": null,
-      "registration_required": true,
-      "registration_url": "https://www.uni-koblenz.de/de/gleichstellung/auftakt-familienservice",
-      "is_free": true,
-      "sources": [
-        "AStA Newsletter"
-      ],
-      "source_urls": [
-        "https://asta-newsletter.uni-koblenz.de/archiv/asta-newsletter-2026-14-11"
-      ],
-      "id": "5ab2ebad6d3f"
-    },
-    {
-      "original_lang": "de",
-      "title_original": "Ersti WinterWorld – Ein Abend voller Winterzauber ❄",
-      "title_en": "Ersti WinterWorld – An Evening Full of Winter Magic",
-      "description_original": "Am 15. Dezember ab 18 Uhr verwandelt sich die Mensaria in eine gemütliche Winterwelt. Freut euch auf einen entspannten Jahresabschluss mit Weihnachtsfilm, Wichteln, Play Area, Kinderpunsch und Glühwein. Bringt eure Lieblingsplätzchen und gerne auch eine Kuscheldecke mit – gemeinsam machen wir es uns richtig schön!",
-      "description_en": "On December 15 from 6 pm the Mensaria transforms into a cozy winter world. Enjoy a relaxed year‑end with a Christmas film, secret Santa, play area, children’s punch and mulled wine. Bring your favorite cookies and a blanket – we’ll make it nice together!",
-      "event_language": "Neutral",
-      "category": "Social & Parties",
-      "start_datetime": "2026-12-15T18:00:00",
-      "end_datetime": "2026-12-15T23:59:59",
-      "location": "Neue Mensa (Grüne Theke)",
-      "registration_required": false,
-      "registration_url": null,
-      "is_free": true,
-      "sources": [
-        "Uni Koblenz Calendar",
-        "AStA Newsletter"
-      ],
-      "source_urls": [
-        "https://www.uni-koblenz.de/de/ssv/asta/aktuelles/termine/ersti-winterworld",
-        "https://asta-newsletter.uni-koblenz.de/archiv/asta-newsletter-2026-14-11"
-      ],
-      "id": "7943f7a6900d"
-    },
-    {
-      "original_lang": "de",
-      "title_original": "Wichteln",
-      "title_en": "Secret Santa",
-      "description_original": "Melde dich für das Wichteln an, bringe deine Lieblingsplätzchen mit und genieße einen magischen Winterabend.",
-      "description_en": "Sign up for the Secret Santa, bring your favorite cookies, and enjoy a magical winter evening.",
-      "event_language": "Neutral",
-      "category": "Social & Parties",
-      "start_datetime": "2026-12-15T18:00:00",
-      "end_datetime": null,
-      "location": "Mensaria",
-      "registration_required": true,
-      "registration_url": "https://wichteln.campus-koblenz.app/ersti-winterworld",
-      "is_free": true,
-      "sources": [
-        "AStA Newsletter"
-      ],
-      "source_urls": [
-        "https://asta-newsletter.uni-koblenz.de/archiv/asta-newsletter-2026-14-11"
-      ],
-      "id": "b4711cc47269"
-    },
-    {
-      "original_lang": "de",
-      "title_original": "3.2. Vorstellung der Listen",
-      "title_en": "3.2. Introduction of the Lists",
-      "description_original": "Ein Wichteln (Secret Santa) für Erstsemester am 15. Dezember 2026 ab 18:00 in der Mensaria. Teilnahme optional, Anmeldung über Link.",
-      "description_en": "A Secret Santa event for first-year students on 15 December 2026 from 18:00 in the Mensaria. Participation is optional, sign‑up via link.",
-      "event_language": "Neutral",
-      "category": "Social & Parties",
-      "start_datetime": "2026-12-15T18:00:00",
-      "end_datetime": null,
-      "location": "Mensaria",
-      "registration_required": false,
-      "registration_url": "https://wichteln.campus-koblenz.app/ersti-winterworld",
-      "is_free": true,
-      "sources": [
-        "AStA Newsletter"
-      ],
-      "source_urls": [
-        "https://asta-newsletter.uni-koblenz.de/archiv/asta-newsletter-2026-14-11"
-      ],
-      "id": "06dff72e970f"
-    },
-    {
-      "original_lang": "en",
-      "title_original": "Prof. Cristiano Rodrigues: Divided Victory: Brazil's 2026 Elections and the Future of Left and Right in Polarized Democracies",
-      "title_en": "Prof. Cristiano Rodrigues: Divided Victory: Brazil's 2026 Elections and the Future of Left and Right in Polarized Democracies",
-      "description_original": "",
-      "description_en": "",
-      "event_language": "EN",
-      "category": "Academic & Workshops",
-      "start_datetime": "2026-12-15T18:15:00",
-      "end_datetime": "2026-12-15T19:45:00",
-      "location": "E312",
-      "registration_required": false,
-      "registration_url": null,
-      "is_free": null,
-      "sources": [
-        "Uni Koblenz Calendar"
-      ],
-      "source_urls": [
-        "https://www.uni-koblenz.de/de/philologie-kulturwissenschaften/kulturwissenschaft/prof-cristiano-rodrigues-divided-victory-brazils-2026-elections-and-the-future-of-left-and-right-in-polarized-democracies"
-      ],
-      "id": "af2523f00dff"
-    },
     {
       "original_lang": "en",
       "title_original": "Walk & Talk // 16 December 2026",
@@ -314,6 +180,28 @@
     },
     {
       "original_lang": "de",
+      "title_original": "Pazifizierung und Polarisierung: Interdisziplinäre Ringvorlesung zu Friedens- und Konfliktforschung",
+      "title_en": "Pacification and Polarisation: Interdisciplinary Lecture Series on Peace and Conflict Research",
+      "description_original": "11.01.2027 - 25.01.2027",
+      "description_en": "From 11 January 2027 to 25 January 2027",
+      "event_language": "DE",
+      "category": "Academic & Workshops",
+      "start_datetime": "2027-01-11T11:00:00",
+      "end_datetime": "2027-01-25T12:00:00",
+      "location": "online",
+      "registration_required": false,
+      "registration_url": null,
+      "is_free": null,
+      "sources": [
+        "Uni Koblenz Calendar"
+      ],
+      "source_urls": [
+        "https://www.uni-koblenz.de/de/fuer-alle/veranstlatungen/pazifizierung-und-polarisierung-interdisziplinaere-ringvorlesung-zu-friedens-und-konfliktforschung"
+      ],
+      "id": "f05238371db2"
+    },
+    {
+      "original_lang": "de",
       "title_original": "\"Wessen Störung stört?\" - Interdisziplinäre Antrittsvorlesung",
       "title_en": "\"Whose Disturbance Disturbs?\" - Interdisciplinary Inaugural Lecture",
       "description_original": "11.01.2027",
@@ -445,6 +333,28 @@
         "https://www.uni-koblenz.de/de/gleichstellung/equality-bites-gleichstellung-zum-mittagessen-3"
       ],
       "id": "5914653e9bab"
+    },
+    {
+      "original_lang": "de",
+      "title_original": "Equality Bites - Gleichstellung zum Mittagessen",
+      "title_en": "Equality Bites – Equality Over Lunch",
+      "description_original": "14.01.2027 - 11.02.2027",
+      "description_en": "From 14 January 2027 to 11 February 2027",
+      "event_language": "DE",
+      "category": "Academic & Workshops",
+      "start_datetime": "2027-01-14T12:00:00",
+      "end_datetime": "2027-02-11T13:00:00",
+      "location": "online",
+      "registration_required": false,
+      "registration_url": null,
+      "is_free": null,
+      "sources": [
+        "Uni Koblenz Calendar"
+      ],
+      "source_urls": [
+        "https://www.uni-koblenz.de/de/fuer-alle/veranstlatungen/equality-bites-gleichstellung-zum-mittagessen"
+      ],
+      "id": "a17daa8183db"
     },
     {
       "original_lang": "de",
@@ -649,8 +559,8 @@
       "original_lang": "de",
       "title_original": "Infoveranstaltung zum Fernstudiengang Energiemanagement M.Sc.",
       "title_en": "Information Session for Distance Learning Program in Energy Management M.Sc.",
-      "description_original": "Kostenlose Online-Veranstaltung zum Fernstudiengang MBA - Master of Business Administration ",
-      "description_en": "Free online event for the distance learning program MBA - Master of Business Administration.",
+      "description_original": "Kostenlose Online-Veranstaltung zum Weiterbildungsmaster Psychologische Diagnostik, Evaluation und Beratung!",
+      "description_en": "Free online event for the continuing education master in Psychological Diagnostics, Evaluation and Counselling!",
       "event_language": "DE",
       "category": "Academic & Workshops",
       "start_datetime": "2027-01-21T12:00:00",
@@ -666,7 +576,8 @@
         "https://www.uni-koblenz.de/de/zfuw/beratung/termine/online-info-veranstaltung-master-fernstudiengang-energiemanagement",
         "https://www.uni-koblenz.de/de/zfuw/beratung/termine/online-info-veranstaltung-personal-und-organisation",
         "https://www.uni-koblenz.de/de/zfuw/beratung/termine/online-info-veranstaltung-master-of-business-administration",
-        "https://www.uni-koblenz.de/de/zfuw/beratung/termine/online-info-veranstaltung-angewandte-umweltwissenschaften"
+        "https://www.uni-koblenz.de/de/zfuw/beratung/termine/online-info-veranstaltung-angewandte-umweltwissenschaften",
+        "https://www.uni-koblenz.de/de/zfuw/beratung/termine/info-veranstaltung-master-fernstudiengang-master-fernstudiengang-psy"
       ],
       "id": "5aff71d8f24b"
     },
