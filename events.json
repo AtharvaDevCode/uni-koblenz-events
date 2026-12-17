@@ -1,29 +1,7 @@
 {
-  "last_updated": "2026-12-16T17:28:37",
+  "last_updated": "2026-12-17T13:38:30",
   "count": 57,
   "events": [
-    {
-      "original_lang": "en",
-      "title_original": "Walk & Talk // 16 December 2026",
-      "title_en": "Walk & Talk // 16 December 2026",
-      "description_original": "Join us for our upcoming Walk & Talk event in December! 🌿 A great chance to practise your English in a relaxed, real-life setting, meet other students, and take a lovely break along the Moselle.",
-      "description_en": "Join us for our upcoming Walk & Talk event in December! 🌿 A great chance to practise your English in a relaxed, real-life setting, meet other students, and take a lovely break along the Moselle.",
-      "event_language": "EN",
-      "category": "International",
-      "start_datetime": "2026-12-16T12:30:00",
-      "end_datetime": "2026-12-16T13:30:00",
-      "location": "F Building",
-      "registration_required": true,
-      "registration_url": "https://www.uni-koblenz.de",
-      "is_free": null,
-      "sources": [
-        "Uni Koblenz Calendar"
-      ],
-      "source_urls": [
-        "https://www.uni-koblenz.de/de/philologie-kulturwissenschaften/anglistik/anglistik-amerikanistik/aktuelles/walk-and-talk"
-      ],
-      "id": "6581c14f04bc"
-    },
     {
       "original_lang": "de",
       "title_original": "Cocktail Special – Sonderpreis im Florinsmarkt",
@@ -1068,6 +1046,28 @@
         "https://www.uni-koblenz.de/de/zfl/veranstaltungen/fortbildungen-und-workshops/wintersemester-2026-27/tagung-und-thementag-sprachbildung"
       ],
       "id": "0206a6202e29"
+    },
+    {
+      "original_lang": "de",
+      "title_original": "Fem Poetry",
+      "title_en": "Fem Poetry",
+      "description_original": "",
+      "description_en": "",
+      "event_language": "DE",
+      "category": "Social & Parties",
+      "start_datetime": "2027-03-08T19:00:00",
+      "end_datetime": "2027-03-08T22:00:00",
+      "location": "Circus Maximus, Stegemannstraße 30, 56068 Koblenz",
+      "registration_required": false,
+      "registration_url": null,
+      "is_free": null,
+      "sources": [
+        "Uni Koblenz Calendar"
+      ],
+      "source_urls": [
+        "https://www.uni-koblenz.de/de/fuer-alle/veranstlatungen/fem-poetry"
+      ],
+      "id": "7e16b92020c7"
     },
     {
       "original_lang": "de",
