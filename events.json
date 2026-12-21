@@ -1,29 +1,7 @@
 {
-  "last_updated": "2026-12-20T12:45:16",
-  "count": 54,
+  "last_updated": "2026-12-21T15:57:49",
+  "count": 57,
   "events": [
-    {
-      "original_lang": "de",
-      "title_original": "Stammtisch Neurodivergenz",
-      "title_en": "Neurodivergence Meet‑up",
-      "description_original": "Monatlicher Stammtisch zum Austausch über Neurodivergenz, jeweils am 3. Mittwoch im Monat in der Studikneipe Florinsmarkt.",
-      "description_en": "Monthly meet‑up for discussing neurodivergence, held on the third Wednesday of each month at the Studikneipe Florinsmarkt.",
-      "event_language": "DE",
-      "category": "Social & Parties",
-      "start_datetime": "2026-12-20T00:00:00",
-      "end_datetime": null,
-      "location": "Studikneipe Florinsmarkt",
-      "registration_required": false,
-      "registration_url": null,
-      "is_free": true,
-      "sources": [
-        "AStA Newsletter"
-      ],
-      "source_urls": [
-        "https://asta-newsletter.uni-koblenz.de/archiv/asta-newsletter-2026-14-11"
-      ],
-      "id": "db956a4de584"
-    },
     {
       "original_lang": "en",
       "title_original": "Self-Regulation and Reflective Practice in Teacher Education",
@@ -447,6 +425,28 @@
     },
     {
       "original_lang": "de",
+      "title_original": "MiMiKo in Musical",
+      "title_en": "MiMiKo Musical",
+      "description_original": "Musicalaufführung von MiMiKo im Raum D 244.",
+      "description_en": "Musical performance by MiMiKo in room D 244.",
+      "event_language": "DE",
+      "category": "Social & Parties",
+      "start_datetime": "2027-01-20T12:00:00",
+      "end_datetime": "2027-01-20T14:00:00",
+      "location": "D 244",
+      "registration_required": false,
+      "registration_url": null,
+      "is_free": null,
+      "sources": [
+        "Uni Koblenz Calendar"
+      ],
+      "source_urls": [
+        "https://www.uni-koblenz.de/de/philologie-kulturwissenschaften/musik/termine/mimiko"
+      ],
+      "id": "ff90820873d1"
+    },
+    {
+      "original_lang": "de",
       "title_original": "Arbeitsplatz Museum - forschen, ausstellen, vermitteln",
       "title_en": "Workplace Museum - Research, Exhibit, Communicate",
       "description_original": "Vortrag Prof. Dr. Andreas Schmauder · Landesmuseum Koblenz",
@@ -561,6 +561,28 @@
         "https://www.uni-koblenz.de/de/philologie-kulturwissenschaften/musik/termine/eignungspruefung"
       ],
       "id": "57becd275fdd"
+    },
+    {
+      "original_lang": "de",
+      "title_original": "Wer versteht hier wen? Intentionen, Vertrauen und Kontrolle in pädagogischen und technischen Beziehungen - Interdisziplinäre Antrittsvorlesung",
+      "title_en": "Who Understands Whom? Intentions, Trust and Control in Pedagogical and Technical Relationships – Interdisciplinary Inaugural Lecture",
+      "description_original": "Interdisziplinäre Antrittsvorlesung zu Intentionen, Vertrauen und Kontrolle in pädagogischen und technischen Beziehungen.",
+      "description_en": "Interdisciplinary inaugural lecture on intentions, trust, and control in pedagogical and technical relationships.",
+      "event_language": "DE",
+      "category": "Academic & Workshops",
+      "start_datetime": "2027-01-25T18:00:00",
+      "end_datetime": "2027-01-25T20:00:00",
+      "location": null,
+      "registration_required": false,
+      "registration_url": null,
+      "is_free": null,
+      "sources": [
+        "Uni Koblenz Calendar"
+      ],
+      "source_urls": [
+        "https://www.uni-koblenz.de/de/fuer-alle/veranstlatungen/wer-versteht-hier-wen-intentionen-vertrauen-und-kontrolle-in-paedagogischen-und-technischen-beziehungen-interdisziplinaere-antrittsvorlesung"
+      ],
+      "id": "51c680d7b4ba"
     },
     {
       "original_lang": "de",
@@ -715,6 +737,28 @@
         "https://www.uni-koblenz.de/de/ifgpz/das-ifgpz/veranstaltungen/successful-speaking-feb-27"
       ],
       "id": "cb9d98db7e96"
+    },
+    {
+      "original_lang": "de",
+      "title_original": "Abschlusskonzert Rock-Pop-Jazz-Ensemble",
+      "title_en": "Final Concert of the Rock-Pop-Jazz Ensemble",
+      "description_original": "Abschlusskonzert des Rock-Pop-Jazz-Ensembles im Raum D 239.",
+      "description_en": "Final concert of the Rock-Pop-Jazz Ensemble in room D 239.",
+      "event_language": "Neutral",
+      "category": "Social & Parties",
+      "start_datetime": "2027-02-06T19:00:00",
+      "end_datetime": "2027-02-06T22:00:00",
+      "location": "D 239",
+      "registration_required": false,
+      "registration_url": null,
+      "is_free": null,
+      "sources": [
+        "Uni Koblenz Calendar"
+      ],
+      "source_urls": [
+        "https://www.uni-koblenz.de/de/philologie-kulturwissenschaften/musik/termine/abschlusskonzert-rock-pop-ensemble"
+      ],
+      "id": "570613411d71"
     },
     {
       "original_lang": "mixed",
@@ -913,6 +957,28 @@
         "https://www.uni-koblenz.de/de/ifgpz/das-ifgpz/promotionsbetreuung/promotionen-gut-betreut-feb-27"
       ],
       "id": "f0fed72f6af5"
+    },
+    {
+      "original_lang": "de",
+      "title_original": "Fachtag \"Biographien und Erinnern - Diskurs und Vermittlung\"",
+      "title_en": "Specialist Day \"Biographies and Remembering – Discourse and Mediation\"",
+      "description_original": "Fachtag zum Thema Biographien und Erinnern mit Vorträgen und Diskussionen.",
+      "description_en": "Specialist day focusing on biographies and remembering, featuring talks and discussions.",
+      "event_language": "DE",
+      "category": "Academic & Workshops",
+      "start_datetime": "2027-02-26T09:30:00",
+      "end_datetime": "2027-02-26T16:00:00",
+      "location": null,
+      "registration_required": false,
+      "registration_url": null,
+      "is_free": null,
+      "sources": [
+        "Uni Koblenz Calendar"
+      ],
+      "source_urls": [
+        "https://www.uni-koblenz.de/de/zfl/veranstaltungen/fortbildungen-und-workshops/wintersemester-2026-27/fachtag-biographie-und-erinnerung"
+      ],
+      "id": "7ee5570470fa"
     },
     {
       "original_lang": "de",
