@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-21T15:57:49",
-  "count": 57,
+  "last_updated": "2026-12-22T14:28:42",
+  "count": 58,
   "events": [
     {
       "original_lang": "en",
@@ -1156,6 +1156,28 @@
         "https://www.uni-koblenz.de/de/ifgpz/das-ifgpz/veranstaltungen/projektmanagement-an-hochschulen-apr-27"
       ],
       "id": "f41b980e5fc3"
+    },
+    {
+      "original_lang": "mixed",
+      "title_original": "exist-Women SUMMIT RLP",
+      "title_en": "exist-Women SUMMIT RLP",
+      "description_original": "Ein Summit für ganz Rheinland-Pfalz!",
+      "description_en": "A summit for the whole Rhineland-Palatinate!",
+      "event_language": "DE",
+      "category": "Academic & Workshops",
+      "start_datetime": "2027-04-14T11:00:00",
+      "end_datetime": "2027-04-14T16:00:00",
+      "location": "Umwelt-Campus Birkenfeld",
+      "registration_required": true,
+      "registration_url": "https://www.uni-koblenz.de/de/gruendungsbuero/exist-women-summit-rlp",
+      "is_free": null,
+      "sources": [
+        "Uni Koblenz Calendar"
+      ],
+      "source_urls": [
+        "https://www.uni-koblenz.de/de/gruendungsbuero/exist-women-summit-rlp"
+      ],
+      "id": "8f5ab59a1c85"
     },
     {
       "original_lang": "en",
