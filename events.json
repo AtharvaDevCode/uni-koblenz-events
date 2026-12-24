@@ -1,29 +1,7 @@
 {
-  "last_updated": "2026-12-23T14:12:08",
+  "last_updated": "2026-12-24T14:14:16",
   "count": 58,
   "events": [
-    {
-      "original_lang": "en",
-      "title_original": "Self-Regulation and Reflective Practice in Teacher Education",
-      "title_en": "Self-Regulation and Reflective Practice in Teacher Education",
-      "description_original": "A bi‑weekly 2‑hour course in English that helps student teachers manage stress, feedback, emotions and career doubts through guided exercises and peer reflection.",
-      "description_en": "A bi‑weekly 2‑hour course in English that helps student teachers manage stress, feedback, emotions and career doubts through guided exercises and peer reflection.",
-      "event_language": "EN",
-      "category": "Academic & Workshops",
-      "start_datetime": "2026-12-23T12:00:00",
-      "end_datetime": "2026-12-23T14:00:00",
-      "location": "Room F-312, University of Koblenz",
-      "registration_required": true,
-      "registration_url": "https://www.uni-koblenz.de/de/zfl/veranstaltungen/fortbildungen-und-workshops/wintersemester-2026-27/self-regulation",
-      "is_free": true,
-      "sources": [
-        "Self-Regulation and Reflective  Practice in Teacher Education"
-      ],
-      "source_urls": [
-        "https://www.uni-koblenz.de/de/zfl/veranstaltungen/fortbildungen-und-workshops/wintersemester-2026-27/self-regulation"
-      ],
-      "id": "0d55349fd499"
-    },
     {
       "original_lang": "de",
       "title_original": "Self-Regulation and Reflective Practice in Teacher Education",
@@ -538,6 +516,28 @@
         "https://www.uni-koblenz.de/de/fuer-alle/veranstlatungen/mentale-gesundheit-fuer-lehrkraefte-die-mentale-gesundheit-von-schueler-innen-im-unterricht-foerdern"
       ],
       "id": "f4ebebf52a83"
+    },
+    {
+      "original_lang": "de",
+      "title_original": "Internationaler Tag der Bildung",
+      "title_en": "International Day of Education",
+      "description_original": "Am 24. Januar feiern wir den Internationalen Tag der Bildung!",
+      "description_en": "On January 24 we celebrate the International Day of Education!",
+      "event_language": "DE",
+      "category": "International",
+      "start_datetime": "2027-01-24T00:00:00",
+      "end_datetime": "2027-01-24T23:59:59",
+      "location": null,
+      "registration_required": false,
+      "registration_url": null,
+      "is_free": null,
+      "sources": [
+        "Uni Koblenz Calendar"
+      ],
+      "source_urls": [
+        "https://www.uni-koblenz.de/de/gleichstellung/internationaler-tag-der-bildung"
+      ],
+      "id": "115a64252e80"
     },
     {
       "original_lang": "de",
