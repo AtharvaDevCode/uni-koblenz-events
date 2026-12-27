@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-26T13:36:43",
-  "count": 58,
+  "last_updated": "2026-12-27T13:49:26",
+  "count": 59,
   "events": [
     {
       "original_lang": "de",
@@ -444,6 +444,28 @@
         "https://www.uni-koblenz.de/de/philologie-kulturwissenschaften/institut-fuer-geschichte/termine/arbeitsplatz_museum_vortrag"
       ],
       "id": "789531b925c9"
+    },
+    {
+      "original_lang": "de",
+      "title_original": "Filmvorführung TARANTISM REVISITED",
+      "title_en": "Film Screening TARANTISM REVISITED",
+      "description_original": "Die Institute für Katholische Theologie und Kunstwissenschaft (Arbeitsbereich Ästhetische Ethnologie) laden zur Vorführung des Filmes TARANTISM REVISITED ein.",
+      "description_en": "The Institute for Catholic Theology and Art History (Department of Aesthetic Ethnology) invites you to the screening of the film TARANTISM REVISITED.",
+      "event_language": "DE",
+      "category": "Academic & Workshops",
+      "start_datetime": "2027-01-20T18:15:00",
+      "end_datetime": "2027-01-20T23:59:59",
+      "location": "F 314",
+      "registration_required": false,
+      "registration_url": null,
+      "is_free": null,
+      "sources": [
+        "Uni Koblenz Calendar"
+      ],
+      "source_urls": [
+        "https://www.uni-koblenz.de/de/philologie-kulturwissenschaften/katholische-theologie/aktuelles/termine/filmvorfuehrung-tarantism-revisited"
+      ],
+      "id": "c73f54a9adc6"
     },
     {
       "original_lang": "de",
