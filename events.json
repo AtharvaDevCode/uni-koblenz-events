@@ -1,29 +1,7 @@
 {
-  "last_updated": "2026-12-27T13:49:26",
-  "count": 59,
+  "last_updated": "2026-12-28T17:06:35",
+  "count": 58,
   "events": [
-    {
-      "original_lang": "de",
-      "title_original": "Self-Regulation and Reflective Practice in Teacher Education",
-      "title_en": "Self-Regulation and Reflective Practice in Teacher Education",
-      "description_original": "Teaching can be rewarding, but it also comes with many challenges, such as managing stress, dealing with performance pressure and feedback, handling emotional situations, or questioning your future as a teacher.",
-      "description_en": "Teaching can be rewarding, but it also comes with many challenges, such as managing stress, dealing with performance pressure and feedback, handling emotional situations, or questioning your future as a teacher.",
-      "event_language": "EN",
-      "category": "Academic & Workshops",
-      "start_datetime": "2026-12-27T12:00:00",
-      "end_datetime": "2026-12-27T14:00:00",
-      "location": "Room F-312",
-      "registration_required": true,
-      "registration_url": "https://www.uni-koblenz.de/de/zfl/veranstaltungen/fortbildungen-und-workshops/wintersemester-2026-27/self-regulation",
-      "is_free": true,
-      "sources": [
-        "Self-Regulation and Reflective  Practice in Teacher Education"
-      ],
-      "source_urls": [
-        "https://www.uni-koblenz.de/de/zfl/veranstaltungen/fortbildungen-und-workshops/wintersemester-2026-27/self-regulation"
-      ],
-      "id": "c23119ae3dbf"
-    },
     {
       "original_lang": "en",
       "title_original": "Self-Regulation and Reflective Practice in Teacher Education",
